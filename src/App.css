@@ -1,0 +1,38 @@
+@font-face {
+  font-family: IBM;
+  src: url(/public/Fonts/IBM/IBMPlexSansArabic-Regular.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: IBM;
+  src: url(/public/Fonts/IBM/IBMPlexSansArabic-Light.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: IBM;
+  src: url(/public/Fonts/IBM/IBMPlexSansArabic-Medium.ttf);
+  font-weight: 600;
+}
+
+body {
+  background: linear-gradient(135deg, #e3f2fd, #f5f7fa);
+}
+
+@media (max-width: 600px) {
+  .main-card {
+    width: 90vw;
+    padding: 10px;
+  }
+
+  .main-card h1 {
+    font-size: 50px;
+  }
+
+  .main-card h5 {
+    font-size: 14px;
+  }
+
+  .main-card svg {
+    font-size: 30px;
+  }
+}
